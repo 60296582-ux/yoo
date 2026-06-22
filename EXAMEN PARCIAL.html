@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIONIER JEANS</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.barra,footer{
+background:#000000;
+color:white;
+text-align:center;
+padding:12px;
+font-weight:bold;
+}
+
+header{
+background:#d8b400;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 50px;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+margin-left:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:white;
+}
+
+.inicio,.bloque{
+width:90%;
+margin:25px auto;
+background:white;
+padding:25px;
+display:flex;
+align-items:center;
+gap:30px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.inicio img,
+.bloque img{
+width:45%;
+height:280px;
+object-fit:cover;
+border-radius:5px;
+}
+
+.info,.texto{
+width:55%;
+}
+
+.info h1{
+font-size:48px;
+color:#2c2c2c;
+margin-bottom:15px;
+}
+
+.info p,
+.texto p{
+color:#555;
+line-height:1.8;
+margin-bottom:15px;
+}
+
+.texto h2{
+color:#222;
+margin-bottom:10px;
+font-size:28px;
+}
+
+.boton{
+background:#d8b400;
+color:black;
+padding:12px 25px;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+@media(max-width:768px){
+
+header,
+.inicio,
+.bloque{
+flex-direction:column;
+}
+
+.inicio img,
+.bloque img,
+.info,
+.texto{
+width:100%;
+}
+
+.info h1{
+font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="barra">
+ENVÍO EXPRESS • NUEVA COLECCIÓN DENIM
+</div>
+
+<header>
+
+<div class="logo">PIONIER</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Hombre</a>
+<a href="#">Mujer</a>
+<a href="#">Jeans</a>
+<a href="#">Contacto</a>
+</nav>
+
+</header>
+
+<section class="inicio">
+
+<img src="imagenes/pexels-cottonbro-6764142.jpg">
+
+<div class="info">
+
+<h1>LOS MEJORES JEANS</h1>
+
+<p>
+Descubre prendas que combinan calidad, comodidad y estilo.
+Diseños modernos inspirados en la esencia auténtica del denim.
+</p>
+
+<a href="#" class="boton">Ver Colección</a>
+
+</div>
+
+</section>
+
+<section class="bloque">
+
+<div class="texto">
+
+<h2>Nuestra Esencia</h2>
+
+<p>
+Creamos prendas resistentes, cómodas y versátiles para acompañarte
+en cada momento. El denim representa autenticidad y personalidad.
+</p>
+
+</div>
+
+<img src="imagenes/pexels-ferhuelgas-31988319.jpg">
+
+</section>
+
+<section class="bloque">
+
+<img src="imagenes/pexels-wb2008-2129970.jpg">
+
+<div class="texto">
+
+<h2>Colección Hombre</h2>
+
+<p>
+Jeans y prendas urbanas con diseños modernos para quienes buscan
+comodidad y elegancia en su día a día.
+</p>
+
+</div>
+
+</section>
+
+<section class="bloque">
+
+<div class="texto">
+
+<h2>Colección Mujer</h2>
+
+<p>
+Tendencias actuales que resaltan el estilo y la confianza,
+combinando moda y comodidad en cada detalle.
+</p>
+
+</div>
+
+<img src="imagenes/pexels-florencia-perez-2154456999-37723794.jpg">
+
+</section>
+
+<footer>
+PIONIER JEANS © 2026
+</footer>
+
+</body>
+</html>
